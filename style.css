@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@font-face {
+    font-family: "moneta";
+    src: url("MonetaSans-Regular.otf");
+}
+
+@font-face {
+    font-family: "moneta-bold";
+    src: url("MonetaSans-Bold.otf");
+}
+
+@font-face {
+    font-family: "montera";
+    src: url("Moneta-Regular.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+    outline: none;
+}
+body{
+    min-height: 100;
+    width: 100vw;
+    border: 100px solid black;
+}
+main {
+    display: flex;
+    width: 100%;
+    height: max-content;
+    background-color: #E5E5E5;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    height: 14vh;
+    width: 88%;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.text-section {
+    width: 45%;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+nav .text-section p:nth-child(1) {
+    margin-right: 10px;
+    font-weight: 800;
+    font-size: 1.6rem;
+}
+
+.text-2 {
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+.nav-button {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 2px solid black;
+    background-color: #FFDA58;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+section {
+    height: 115vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+#phone-img {
+    height: 100%;
+    width: 42%;
+}
+
+.hero-text {
+    padding-top: 100px;
+    img {
+        margin-top: 20px;
+        padding-left: 80px;
+    }
+}
+
+#main-text {
+    line-height: 120px;
+    z-index: 10;
+    padding-left: 80px;
+    font-family: "montera";
+    font-weight: 900;
+    font-size: 7rem;
+}
+
+#info {
+    margin-top: 40px;
+    padding-left: 80px;
+    display: flex;
+    align-items: center;
+    span:nth-child(1) {
+        font-family: "moneta";
+        font-size: 6rem;
+        font-weight: 900;
+        color: #AFAFAF;
+    }
+    span:nth-child(3) {
+        margin-left: 50px;
+        font-size: 1rem;
+    }
+}
